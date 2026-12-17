@@ -1,0 +1,156 @@
+2026.12.15 21:44:05 INFO  Started: Metals version 1.6.9 in folders 'D:\New folder (13)\agripanen' for client Visual Studio Code 1.148.0.
+2026.12.15 21:44:05 INFO  Memory monitor started
+2026.12.15 21:44:06 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.15 21:49:43 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:49:45 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 15, 2026 9:49:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.12.15 21:49:45 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 15, 2026 9:49:45 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4
+2026.12.15 21:49:45 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:49:45 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:49:45 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:49:52 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:10 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:10 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:10 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:11 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:11 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:11 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:11 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:12 WARN  no build target for: D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala
+2026.12.15 21:50:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:12 WARN  Could not find semantic tokens for: file:///D:/New%20folder%20(13)/agripanen/src/main/scala/agripanen/Main.scala
+2026.12.15 21:50:13 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:13 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:13 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 15, 2026 9:50:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 29
+2026.12.15 21:50:14 WARN  no build target for: D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala
+2026.12.15 21:50:14 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 21:50:14 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 22:09:57 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.15 22:09:57 WARN  no build target for: D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala
+2026.12.15 22:09:57 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:25:57 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:25:59 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:25:59 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:25:59 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:10 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Views.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:10 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Routes.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Routes.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Routes.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Routes.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:27 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\web\Routes.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:27 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\model\Models.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 17, 2026 11:26:29 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 67
+2026.12.17 11:26:29 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\model\Models.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:29 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\model\Models.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:38 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\model\Models.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:38 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\DataAwal.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 17, 2026 11:26:38 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 76
+2026.12.17 11:26:38 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\DataAwal.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:38 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\DataAwal.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:47 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\DataAwal.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:49 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\GradingLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 17, 2026 11:26:49 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 87
+2026.12.17 11:26:49 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\GradingLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 11:26:49 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\GradingLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 12:48:03 INFO  Shutting down server
+2026.12.17 12:48:03 INFO  Memory monitor stopped
+2026.12.17 12:48:03 INFO  shutting down Metals
+2026.12.17 12:48:03 INFO  Exiting server
+2026.12.17 12:48:03 ERROR Unexpected error initializing server: 
+org.eclipse.lsp4j.jsonrpc.ResponseErrorException: Request window/showMessageRequest failed with message: Canceled
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleResponse(RemoteEndpoint.java:214)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:198)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.lang.Thread.run(Thread.java:840)
+
+2026.12.17 17:28:15 INFO  Started: Metals version 1.6.9 in folders 'D:\New folder (13)\agripanen' for client Visual Studio Code 1.148.0.
+2026.12.17 17:28:15 INFO  Memory monitor started
+2026.12.17 17:28:17 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.17 17:28:17 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\GradingLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:28:21 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\GradingLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:28:21 INFO  no build target found for D:\New folder (13)\agripanen\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:28:21 WARN  no build target for: D:\New folder (13)\agripanen\build.sbt
+2026.12.17 17:28:25 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\GradingLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:28:26 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 17, 2026 5:28:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.12.17 17:28:27 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:28:26 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:28:27 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:45:38 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 17:45:54 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 20:30:39 INFO  Shutting down server
+2026.12.17 20:30:39 INFO  Memory monitor stopped
+2026.12.17 20:30:39 INFO  shutting down Metals
+2026.12.17 20:30:39 INFO  Exiting server
+2026.12.17 21:36:56 INFO  Started: Metals version 1.6.9 in folders 'D:\New folder (13)\agripanen' for client Visual Studio Code 1.148.0.
+2026.12.17 21:36:57 INFO  Memory monitor started
+2026.12.17 21:36:59 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.17 21:36:59 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:37:01 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:37:01 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:37:01 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 17, 2026 9:37:01 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+2026.12.17 21:37:01 INFO  no build target found for D:\New folder (13)\agripanen\build.sbt. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:37:01 WARN  no build target for: D:\New folder (13)\agripanen\build.sbt
+2026.12.17 21:37:07 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:37:18 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:38:09 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\PanenLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:38:09 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:38:09 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:38:09 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 17, 2026 9:38:10 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+2026.12.17 21:46:00 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:47:09 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:48:13 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:48:28 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:48:31 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Exception in thread "pool-14-thread-1" java.lang.InterruptedException
+	at scala.meta.internal.metals.FutureCancelToken.checkCanceled(FutureCancelToken.scala:29)
+	at scala.meta.internal.pc.CompilerAccess.onCompilerJobQueue$$anonfun$1(CompilerAccess.scala:208)
+	at scala.meta.internal.pc.CompilerJobQueue$Job.run(CompilerJobQueue.scala:153)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026.12.17 21:51:56 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:52:01 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:52:01 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:53:35 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:54:16 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:54:31 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:56:11 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:56:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:57:19 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 21:57:19 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:10 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\logic\StokLogic.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+Dec 17, 2026 10:00:12 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 64
+2026.12.17 22:00:12 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:14 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:14 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:14 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:15 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:15 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:17 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:18 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:18 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:00:18 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
+2026.12.17 22:02:18 INFO  no build target found for D:\New folder (13)\agripanen\src\main\scala\agripanen\Main.scala. Using presentation compiler with project's scala-library version: 3.3.8
